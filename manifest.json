@@ -1,0 +1,25 @@
+{
+  "name": "Поддержка",
+  "short_name": "Поддержка",
+  "description": "Приложение поддержки при панике, тревоге и стрессе",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EDF2F7",
+  "theme_color": "#A8DADC",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
